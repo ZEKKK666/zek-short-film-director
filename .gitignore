@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.local.*
+.env*
+.cinematic-aesthetics/
+*.html
+.DS_Store
+Thumbs.db
+drafts/
+private/
+output/
+.venv/
+.vscode/
+.idea/

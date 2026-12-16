@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title">
+<title id="title">ZEK Short Film Director · 短片导演与编剧</title>
+<defs>
+<linearGradient id="wall" x2="1" y2="1"><stop stop-color="#ffe4ae"/><stop offset="1" stop-color="#dc7141"/></linearGradient>
+<pattern id="ticks" width="48" height="14" patternUnits="userSpaceOnUse"><path d="M0 0v12M12 0v5m12-5v5m12-5v5" stroke="#ede8d7" stroke-width="2"/></pattern>
+</defs>
+<path fill="#121b1e" d="M0 0h1200v340H0z"/>
+<rect x="720" y="26" width="452" height="288" fill="url(#wall)"/>
+<path fill="#8d3f2e" opacity=".43" d="M720 26h270L720 191zm0 197L1043 26h74L720 268zm0 71L1161 26h11v41L772 314h-52z"/>
+<path d="M1062 26v288h110V26" fill="#472e2a"/>
+<path d="M1063 26v288" stroke="#ffda92" stroke-width="4"/>
+<path d="M1076 121l50-2m-38 44l35 1m-48 41l72-2m-56 61l32-1" stroke="#f1c38e" stroke-width="3"/>
+<path d="M1069 78h84" stroke="#ff643a" stroke-width="5"/>
+<path d="M900 314q7-62 69-92l4-21-17-3-4-17-9-3 5-11-16-4 13-31c-16-56 73-79 100-27 16 33-16 64-10 94l7 18 18 8v89z" fill="#182125"/>
+<path d="M955 123q-15 10-23-4c-8-14 6-26 20-24 9-26 41-24 51-15 19-9 42 6 48 30 17 11 11 27 6 42l-21 31-34-11-21-47z" fill="#182125"/>
+<path d="M943 77h118v5H943z" fill="#182125"/>
+<g font-family="monospace" fill="#f96943" font-size="17" letter-spacing="3"><text x="54" y="64">ZEK   /   SHORT FILM DIRECTOR</text></g>
+<g fill="#f9f1dc" font-family="Arial, Helvetica, sans-serif" font-weight="bold" letter-spacing="-4"><text x="48" y="166" font-size="99">SHORT FILM</text><text x="48" y="258" font-size="99">DIRECTOR<tspan fill="#ff6941">.</tspan></text></g>
+<rect x="48" y="294" width="612" height="14" fill="url(#ticks)"/>
+</svg>

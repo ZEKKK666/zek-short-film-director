@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.codex/hollywood-director-writer-agent/cinematic-aesthetics.schema.json",
+  "title": "Cinematic Aesthetic Decision Database",
+  "description": "A rights-aware evidence model for transferable visual decisions. A record stores a problem-to-mechanism chain, not a creator style preset.",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "records"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "generated_at": {"type": "string", "format": "date"},
+    "records": {
+      "type": "array",
+      "minItems": 15,
+      "items": {"$ref": "#/$defs/decisionRecord"}
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nonEmptyString": {"type": "string", "minLength": 1},
+    "nonEmptyStringArray": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/nonEmptyString"}
+    },
+    "decisionRecord": {
+      "type": "object",
+      "required": [
+        "record_id", "work", "creators", "source_ids", "problem_tags",
+        "stage_tags", "format_tags", "emotion_tags", "visual_tags",
+        "conditions", "decision", "image_logic", "craft", "audience_effect",
+        "transfer", "frame_evidence", "provenance"
+      ],
+      "properties": {
+        "record_id": {"type": "string", "pattern": "^cad_[a-z0-9_]+$"},
+        "work": {
+          "type": "object",
+          "required": ["title", "year", "format"],
+          "properties": {
+            "title": {"$ref": "#/$defs/nonEmptyString"},
+            "year": {"type": "integer", "minimum": 1888, "maximum": 2100},
+            "format": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "creators": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["role", "name"],
+            "properties": {
+              "role": {"$ref": "#/$defs/nonEmptyString"},
+              "name": {"$ref": "#/$defs/nonEmptyString"}
+            },
+            "additionalProperties": false
+          }
+        },
+        "source_ids": {"$ref": "#/$defs/nonEmptyStringArray"},
+        "problem_tags": {"$ref": "#/$defs/nonEmptyStringArray"},
+        "stage_tags": {"$ref": "#/$defs/nonEmptyStringArray"},
+        "format_tags": {"$ref": "#/$defs/nonEmptyStringArray"},
+        "emotion_tags": {"$ref": "#/$defs/nonEmptyStringArray"},
+        "visual_tags": {"$ref": "#/$defs/nonEmptyStringArray"},
+        "conditions": {
+          "type": "object",
+          "required": ["entry_state", "story_job", "audience_knowledge", "constraints"],
+          "properties": {
+            "entry_state": {"$ref": "#/$defs/nonEmptyString"},
+            "story_job": {"$ref": "#/$defs/nonEmptyString"},
+            "audience_knowledge": {"$ref": "#/$defs/nonEmptyString"},
+            "constraints": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "decision": {
+          "type": "object",
+          "required": ["chosen", "rejected_alternative", "why"],
+          "properties": {
+            "chosen": {"$ref": "#/$defs/nonEmptyString"},
+            "rejected_alternative": {"$ref": "#/$defs/nonEmptyString"},
+            "why": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "image_logic": {
+          "type": "object",
+          "required": ["function", "relations", "attention", "material_argument", "exit_pressure"],
+          "properties": {
+            "function": {"$ref": "#/$defs/nonEmptyString"},
+            "relations": {"$ref": "#/$defs/nonEmptyString"},
+            "attention": {"$ref": "#/$defs/nonEmptyString"},
+            "material_argument": {"$ref": "#/$defs/nonEmptyString"},
+            "exit_pressure": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "craft": {
+          "type": "object",
+          "required": ["composition", "camera", "lens_distance", "lighting", "color", "production_design", "performance", "edit_sound"],
+          "properties": {
+            "composition": {"$ref": "#/$defs/nonEmptyString"},
+            "camera": {"$ref": "#/$defs/nonEmptyString"},
+            "lens_distance": {"$ref": "#/$defs/nonEmptyString"},
+            "lighting": {"$ref": "#/$defs/nonEmptyString"},
+            "color": {"$ref": "#/$defs/nonEmptyString"},
+            "production_design": {"$ref": "#/$defs/nonEmptyString"},
+            "performance": {"$ref": "#/$defs/nonEmptyString"},
+            "edit_sound": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "audience_effect": {
+          "type": "object",
+          "required": ["immediate", "inference", "aftereffect"],
+          "properties": {
+            "immediate": {"$ref": "#/$defs/nonEmptyString"},
+            "inference": {"$ref": "#/$defs/nonEmptyString"},
+            "aftereffect": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "transfer": {
+          "type": "object",
+          "required": ["rule", "best_used_when", "failure_boundary", "anti_imitation", "ablation_test"],
+          "properties": {
+            "rule": {"$ref": "#/$defs/nonEmptyString"},
+            "best_used_when": {"$ref": "#/$defs/nonEmptyString"},
+            "failure_boundary": {"$ref": "#/$defs/nonEmptyString"},
+            "anti_imitation": {"$ref": "#/$defs/nonEmptyString"},
+            "ablation_test": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        },
+        "frame_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["source_id", "locator", "image_policy", "image_path", "source_quality", "color_metadata"],
+            "properties": {
+              "source_id": {"$ref": "#/$defs/nonEmptyString"},
+              "locator": {"$ref": "#/$defs/nonEmptyString"},
+              "image_policy": {"enum": ["link-only", "private-local", "owned", "licensed", "public-domain"]},
+              "image_path": {"type": ["string", "null"]},
+              "source_quality": {"$ref": "#/$defs/nonEmptyString"},
+              "color_metadata": {
+                "type": ["object", "null"],
+                "properties": {
+                  "input_color_space": {"$ref": "#/$defs/nonEmptyString"},
+                  "display_transform": {"$ref": "#/$defs/nonEmptyString"},
+                  "source_quality": {"$ref": "#/$defs/nonEmptyString"},
+                  "extraction_method": {"$ref": "#/$defs/nonEmptyString"},
+                  "sample_basis": {"$ref": "#/$defs/nonEmptyString"}
+                },
+                "required": ["input_color_space", "display_transform", "source_quality", "extraction_method", "sample_basis"],
+                "additionalProperties": false
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "required": ["analyzed_at", "analyst", "validation_status", "confidence", "source_note"],
+          "properties": {
+            "analyzed_at": {"type": "string", "format": "date"},
+            "analyst": {"$ref": "#/$defs/nonEmptyString"},
+            "validation_status": {"enum": ["indexed", "studied", "deep-validated"]},
+            "confidence": {"enum": ["medium", "high"]},
+            "source_note": {"$ref": "#/$defs/nonEmptyString"}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,1356 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-07-15",
+  "records": [
+    {
+      "record_id": "cad_oppenheimer_pov_proximity",
+      "work": {"title": "Oppenheimer", "year": 2023, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Christopher Nolan"},
+        {"role": "Cinematographer", "name": "Hoyte van Hoytema"}
+      ],
+      "source_ids": ["src_asc_oppenheimer_nolan"],
+      "problem_tags": ["subjective-point-of-view", "dual-perspective", "information-control", "intimacy"],
+      "stage_tags": ["visual-thesis", "shot-design", "coverage"],
+      "format_tags": ["feature", "short", "commercial"],
+      "emotion_tags": ["intimacy", "scrutiny", "unease"],
+      "visual_tags": ["camera-distance", "lens-distance", "point-of-view", "face"],
+      "conditions": {
+        "entry_state": "The story contains two competing subjective accounts of the same public history.",
+        "story_job": "Make perspective legible before exposition names whose account controls the scene.",
+        "audience_knowledge": "The viewer understands the event but must feel a change in ownership of it.",
+        "constraints": "The distinction must survive without a decorative palette split or explanatory title."
+      },
+      "decision": {
+        "chosen": "Differentiate viewpoints through the physical relationship between camera, face, and surrounding witnesses.",
+        "rejected_alternative": "Assign each perspective a self-contained color preset and keep the camera grammar unchanged.",
+        "why": "Distance alters identification and pressure at the moment of perception; color alone can label a timeline without changing the viewer's relation to it."
+      },
+      "image_logic": {
+        "function": "Declare whose experience organizes the scene.",
+        "relations": "The dominant subject receives greater perceptual proximity while other bodies become social pressure or evidence.",
+        "attention": "The eye lands on the face, then reads the surrounding room as judgment.",
+        "material_argument": "Skin, breath, shallow spatial separation, and witness density make subjectivity physical.",
+        "exit_pressure": "A cut to the competing viewpoint should feel like a change of custody over the same fact."
+      },
+      "craft": {
+        "composition": "Build frames around the subject-to-witness relation rather than neutral room balance.",
+        "camera": "Place the camera where the active consciousness would feel the pressure, not where coverage is easiest.",
+        "lens_distance": "Change physical proximity and focal relation together; do not fake intimacy only with a long lens.",
+        "lighting": "Keep enough environmental evidence to show what the subject is exposed to.",
+        "color": "Use color state only as supporting orientation, never as the sole perspective marker.",
+        "production_design": "Arrange architecture and witnesses so the room can accuse, isolate, or absorb the subject.",
+        "performance": "Favor micro-reactions that become readable because the camera has earned closeness.",
+        "edit_sound": "Cut on a shift in ownership or pressure; let offscreen voices preserve the public world around the private face."
+      },
+      "audience_effect": {
+        "immediate": "The viewer feels trapped inside one account rather than observing a historical tableau.",
+        "inference": "Perspective is a force acting on evidence, not a neutral container.",
+        "aftereffect": "Later contradictions cause the viewer to reconsider how camera proximity shaped belief."
+      },
+      "transfer": {
+        "rule": "When perspective changes, alter the viewer-subject spatial contract before reaching for a palette label.",
+        "best_used_when": "A scene contains testimony, memory, interrogation, competing loyalties, or public judgment.",
+        "failure_boundary": "It fails when proximity has no relationship to knowledge, danger, or emotional ownership.",
+        "anti_imitation": "Do not copy large-format close-ups, monochrome alternation, historical iconography, or the source film's aspect strategy.",
+        "ablation_test": "Hold color constant and compare whether camera placement alone still makes the active viewpoint unmistakable."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_oppenheimer_nolan",
+          "locator": "Discussion of camera proximity for Oppenheimer's color viewpoint and Strauss's black-and-white viewpoint.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary director craft account; no pixel sample stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Mechanism is anchored in the director's account and deliberately separated from the film's surface identifiers."
+      }
+    },
+    {
+      "record_id": "cad_oppenheimer_eye_trace",
+      "work": {"title": "Oppenheimer", "year": 2023, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Christopher Nolan"},
+        {"role": "Cinematographer", "name": "Hoyte van Hoytema"}
+      ],
+      "source_ids": ["src_asc_hoyte_masterclass"],
+      "problem_tags": ["eye-trace", "rapid-cutting", "attention-control", "clarity"],
+      "stage_tags": ["storyboard", "shot-design", "edit"],
+      "format_tags": ["feature", "short", "commercial", "trailer"],
+      "emotion_tags": ["urgency", "focus", "anticipation"],
+      "visual_tags": ["center-framing", "gaze", "graphic-match", "cut-continuity"],
+      "conditions": {
+        "entry_state": "The sequence must move quickly through dense information.",
+        "story_job": "Preserve orientation and emotional momentum while shot duration contracts.",
+        "audience_knowledge": "The viewer knows the objective but risks losing the next important detail.",
+        "constraints": "Clarity must come from image order, not explanatory dialogue."
+      },
+      "decision": {
+        "chosen": "Design the current frame around where the eye must arrive in the next frame.",
+        "rejected_alternative": "Compose every frame as an isolated balanced still and repair continuity in the edit.",
+        "why": "Attention is temporal; a beautiful frame can still create a costly search at the cut."
+      },
+      "image_logic": {
+        "function": "Pre-position attention for the next piece of information.",
+        "relations": "Faces, hands, instruments, and evidence form a relay rather than independent tableaux.",
+        "attention": "The dominant cue sits near the next cut's entry point or moves the eye toward it.",
+        "material_argument": "Motion, gaze, contrast, and centrality become editorial infrastructure.",
+        "exit_pressure": "The frame contains a directional invitation that the next shot fulfills."
+      },
+      "craft": {
+        "composition": "Use centrality or controlled imbalance according to the next attention target.",
+        "camera": "Choose position partly from the downstream cut, not only the current action.",
+        "lens_distance": "Keep scale changes purposeful so the eye does not search after every cut.",
+        "lighting": "Reserve the strongest local contrast for the active relay point.",
+        "color": "Use color contrast as one attention cue among motion, gaze, and scale.",
+        "production_design": "Remove competing highlights and repeated shapes that steal the relay.",
+        "performance": "Time gaze and hand action to pass attention cleanly.",
+        "edit_sound": "Let sound lead or confirm the eye transfer; do not use speed to conceal broken visual syntax."
+      },
+      "audience_effect": {
+        "immediate": "The sequence feels fast without feeling unreadable.",
+        "inference": "Each new detail seems inevitable rather than arbitrarily selected.",
+        "aftereffect": "The viewer remembers a coherent chain instead of a blur of coverage."
+      },
+      "transfer": {
+        "rule": "Compose for the next cut's attention landing, not only the current frame's balance.",
+        "best_used_when": "Montage, procedural action, chase geography, product demonstration, or evidence chains require speed.",
+        "failure_boundary": "It becomes monotonous when every subject is centered regardless of dramatic pressure.",
+        "anti_imitation": "Do not treat center framing as a creator signature or copy a source sequence's exact graphic pattern.",
+        "ablation_test": "Randomize the cut order while holding shot beauty constant; the intended version should require less eye search."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_hoyte_masterclass",
+          "locator": "Master-class discussion of eye scanning, centered attention, and planning the viewer's next visual step.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary cinematographer master class; no pixel sample stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Transfer is an attention-routing rule, not a prescription for permanent center framing."
+      }
+    },
+    {
+      "record_id": "cad_prisoners_location_source_logic",
+      "work": {"title": "Prisoners", "year": 2013, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Roger Deakins"}
+      ],
+      "source_ids": ["src_asc_prisoners"],
+      "problem_tags": ["night-exterior", "source-lighting", "suspense", "location-selection"],
+      "stage_tags": ["location-scout", "blocking", "lighting", "shot-design"],
+      "format_tags": ["feature", "short", "commercial"],
+      "emotion_tags": ["dread", "isolation", "uncertainty"],
+      "visual_tags": ["practicals", "depth", "negative-space", "weather"],
+      "conditions": {
+        "entry_state": "A grounded night scene needs menace without an unmotivated prestige look.",
+        "story_job": "Let characters enter danger through a believable public environment.",
+        "audience_knowledge": "The viewer senses threat but must still trust the physical world.",
+        "constraints": "Lighting must remain plausible within location, schedule, and blocking."
+      },
+      "decision": {
+        "chosen": "Select and block within locations whose existing practical sources create depth, concealment, and directional pressure.",
+        "rejected_alternative": "Choose a visually empty location and add generalized moonlight to manufacture atmosphere.",
+        "why": "A source that belongs to the world makes suspense feel discovered rather than applied."
+      },
+      "image_logic": {
+        "function": "Turn ordinary infrastructure into a threat field.",
+        "relations": "Characters move between pools of institutional light and uncertain dark.",
+        "attention": "Practical sources reveal only the next necessary zone while preserving offscreen risk.",
+        "material_argument": "Wet surfaces, gas-station fixtures, vehicles, and vapor make light part of the location's labor.",
+        "exit_pressure": "Each move out of a lit pool creates a new unanswered spatial question."
+      },
+      "craft": {
+        "composition": "Use practical pools to divide safe, exposed, and unreadable zones.",
+        "camera": "Place the camera where the source and blocking jointly reveal danger.",
+        "lens_distance": "Retain enough environment to make darkness a real geography, not empty black.",
+        "lighting": "Build from actual or plausible fixtures and augment without changing their apparent origin.",
+        "color": "Let mixed sources carry local reality; avoid a universal night tint.",
+        "production_design": "Choose locations for fixtures, reflective surfaces, sightlines, and escape routes before decoration.",
+        "performance": "Actors cross source boundaries at decisions, not on arbitrary marks.",
+        "edit_sound": "Use source hum, traffic, rain, and occlusion to keep unseen space active."
+      },
+      "audience_effect": {
+        "immediate": "The viewer can map the space yet cannot make it safe.",
+        "inference": "Danger is embedded in ordinary systems rather than announced by style.",
+        "aftereffect": "The location itself remains contaminated after the event."
+      },
+      "transfer": {
+        "rule": "Solve grounded suspense by choosing a location whose believable sources already express the scene's power geometry.",
+        "best_used_when": "Night pursuit, surveillance, abduction risk, institutional corridors, or lonely service environments.",
+        "failure_boundary": "It fails when practicals are visible but do not affect blocking, exposure, or audience knowledge.",
+        "anti_imitation": "Do not copy sodium rain, a specific gas station, desaturated thriller grading, or the source film's weather.",
+        "ablation_test": "Remove the added atmospheric treatment; the source layout should still produce readable danger and depth."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_prisoners",
+          "locator": "Production discussion of choosing gas-station and RV-park environments for their available light and depth rather than adding arbitrary moonlight.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary director-cinematographer production account; no pixel sample stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "The reusable mechanism is location-source causality, not a dark-thriller palette."
+      }
+    },
+    {
+      "record_id": "cad_br2049_true_scale_interactive_color",
+      "work": {"title": "Blade Runner 2049", "year": 2017, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Roger Deakins"}
+      ],
+      "source_ids": ["src_asc_br2049_pdf"],
+      "problem_tags": ["virtual-character", "interactive-light", "scale", "contact"],
+      "stage_tags": ["previsualization", "production-design", "lighting", "vfx"],
+      "format_tags": ["feature", "short", "commercial", "ai-video"],
+      "emotion_tags": ["awe", "longing", "alienation"],
+      "visual_tags": ["led-source", "rain", "fog", "color-spill", "human-scale"],
+      "conditions": {
+        "entry_state": "A nonphysical or oversized figure must feel present in the same weather and emotional space as a live character.",
+        "story_job": "Create contact without pretending the two bodies share the same ontology.",
+        "audience_knowledge": "The viewer knows the figure is artificial but must feel its physical consequence.",
+        "constraints": "VFX, lighting, performance, scale, and camera must agree before final compositing."
+      },
+      "decision": {
+        "chosen": "Create a true-scale luminous source during photography so color and intensity interact with the actor, rain, atmosphere, and set.",
+        "rejected_alternative": "Photograph a neutral plate and add all colored interaction after the fact.",
+        "why": "Real interaction gives performers and materials a shared event while preserving the figure's ontological difference."
+      },
+      "image_logic": {
+        "function": "Make an impossible presence exert believable force.",
+        "relations": "The live body is small but physically touched by the larger image's light.",
+        "attention": "Scale attracts the eye, then color spill redirects attention to the human response.",
+        "material_argument": "Rain, fog, skin, fabric, and wet ground prove that the light occupies space.",
+        "exit_pressure": "When the source changes or disappears, the human world loses a measurable environmental condition."
+      },
+      "craft": {
+        "composition": "Frame scale disparity while preserving a readable line of interaction.",
+        "camera": "Lock camera and VFX geometry early enough that the source can be physically placed.",
+        "lens_distance": "Choose distance from the human emotional beat, then solve the virtual scale around it.",
+        "lighting": "Use a spatially corresponding emitter or previsualized interactive rig.",
+        "color": "Treat hue as emitted energy with falloff and contamination, not a global wash.",
+        "production_design": "Provide surfaces and atmosphere that can receive and reveal the source.",
+        "performance": "Give the actor an accurate eyeline, timing event, and changing light cue.",
+        "edit_sound": "Let scale and intimacy conflict; sound should preserve the human beat rather than only advertise spectacle."
+      },
+      "audience_effect": {
+        "immediate": "The impossible figure feels physically consequential.",
+        "inference": "Artificial intimacy can touch the world without becoming fully human.",
+        "aftereffect": "The remaining colored trace on the character carries the loss of contact."
+      },
+      "transfer": {
+        "rule": "For impossible luminous subjects, design real environmental interaction before compositing surface detail.",
+        "best_used_when": "Holograms, giant screens, projections, portals, virtual performers, or product light events share a frame with live action.",
+        "failure_boundary": "It becomes spectacle wallpaper when the light does not change behavior, material, or the scene's emotional state.",
+        "anti_imitation": "Do not copy a giant pink figure, rain, fog, cyberpunk signage, or the source film's scale ratio.",
+        "ablation_test": "Compare a neutral plate against the interactive-source plate; the intended version should improve contact even before the virtual figure is composited."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_br2049_pdf",
+          "locator": "Production account of the large Pink Joi display used at shooting scale so its light interacted with K, rain, and atmosphere.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Mechanism concerns physical interaction and VFX planning, not the iconic hue or subject."
+      }
+    },
+    {
+      "record_id": "cad_br2049_las_vegas_density",
+      "work": {"title": "Blade Runner 2049", "year": 2017, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Roger Deakins"}
+      ],
+      "source_ids": ["src_asc_br2049_pdf"],
+      "problem_tags": ["monochrome-environment", "world-state", "visibility", "layering"],
+      "stage_tags": ["look-development", "lighting", "production-design", "color"],
+      "format_tags": ["feature", "short", "commercial", "music-video"],
+      "emotion_tags": ["desolation", "heat", "disorientation"],
+      "visual_tags": ["red-orange", "filters", "density", "silhouette", "atmosphere"],
+      "conditions": {
+        "entry_state": "A sequence needs a dominant color world without flattening every plane into one digital tint.",
+        "story_job": "Make an environment feel chemically and historically altered.",
+        "audience_knowledge": "The viewer enters an unfamiliar territory and must read depth through scarcity.",
+        "constraints": "The look must survive movement, skin, atmosphere, and exposure changes."
+      },
+      "decision": {
+        "chosen": "Construct the dominant hue through layered physical filtration, source color, atmosphere, density, and selective contrast.",
+        "rejected_alternative": "Apply one uniform color overlay to normally lit footage.",
+        "why": "A world state needs variation in depth and material response; a wash collapses those differences."
+      },
+      "image_logic": {
+        "function": "Make color describe the air and history of the place.",
+        "relations": "Bodies emerge as density changes rather than through arbitrary rim light.",
+        "attention": "Luminance and atmospheric separation guide the eye inside a narrow hue family.",
+        "material_argument": "Dust, filters, practical sources, and layered exposure imply contaminated volume.",
+        "exit_pressure": "Leaving the color field should feel like crossing a physical boundary, not changing a LUT."
+      },
+      "craft": {
+        "composition": "Separate planes by density, scale, and occlusion when hue contrast is intentionally limited.",
+        "camera": "Choose angles that let atmosphere reveal distance and obstruction.",
+        "lens_distance": "Protect the subject's readable luminance relation inside the dominant field.",
+        "lighting": "Build color into sources and filtration; preserve selective darker and cleaner zones.",
+        "color": "Use a dominant family with controlled internal variance, not a single sampled swatch.",
+        "production_design": "Select materials whose reflectance and wear react differently within the same hue field.",
+        "performance": "Let visibility and air resistance affect movement and gaze.",
+        "edit_sound": "Use transitions in density and silence to mark passage through the environment."
+      },
+      "audience_effect": {
+        "immediate": "The viewer feels immersed in a hostile medium rather than shown a color theme.",
+        "inference": "The environment has an unseen physical cause and a past.",
+        "aftereffect": "The dominant hue is remembered as a condition of survival, not decoration."
+      },
+      "transfer": {
+        "rule": "A monochrome world needs layered luminance, material response, and atmospheric depth; hue alone is not a world.",
+        "best_used_when": "Dust, smoke, emergency light, industrial contamination, ritual spaces, or branded color worlds dominate a sequence.",
+        "failure_boundary": "It fails when skin, props, air, and architecture all receive the same undifferentiated treatment.",
+        "anti_imitation": "Do not copy orange Las Vegas, statues, silhouettes, or the source film's production design.",
+        "ablation_test": "Convert the frame to grayscale; depth, hierarchy, and subject legibility should still work."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_br2049_pdf",
+          "locator": "Production description of the Las Vegas look built through filters, gels, source color, and layered density.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no color values extracted from the PDF.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "No palette values are stored because the publication reproduction is not a camera or grading source."
+      }
+    },
+    {
+      "record_id": "cad_br2049_light_as_choreography",
+      "work": {"title": "Blade Runner 2049", "year": 2017, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Roger Deakins"}
+      ],
+      "source_ids": ["src_asc_br2049_pdf"],
+      "problem_tags": ["complex-action", "previsualization", "lighting-cues", "information-control"],
+      "stage_tags": ["storyboard", "previsualization", "lighting", "edit"],
+      "format_tags": ["feature", "short", "commercial", "music-video"],
+      "emotion_tags": ["confusion", "threat", "rhythmic-tension"],
+      "visual_tags": ["programmed-light", "silhouette", "music-sync", "partial-reveal"],
+      "conditions": {
+        "entry_state": "Multiple bodies and unstable images occupy one action space.",
+        "story_job": "Turn confusion into controlled information rather than visual noise.",
+        "audience_knowledge": "The viewer should alternately identify and lose the active threat.",
+        "constraints": "Performance, camera, light, music, and VFX timing must share a repeatable cue map."
+      },
+      "decision": {
+        "chosen": "Previsualize lighting changes as part of the action choreography and editorial rhythm.",
+        "rejected_alternative": "Light the set for general coverage and create rhythm only in post.",
+        "why": "When visibility itself changes, lighting is a narrative event that actors and camera must perform against."
+      },
+      "image_logic": {
+        "function": "Make revelation and concealment the action grammar.",
+        "relations": "Bodies exchange dominance whenever the light state changes.",
+        "attention": "Programmed cues isolate the current collision, threat, or mistaken identity.",
+        "material_argument": "Screens, reflections, and darkness behave like active scene partners.",
+        "exit_pressure": "Each light state promises a new configuration that the next cue interrupts."
+      },
+      "craft": {
+        "composition": "Design readable silhouettes and collision zones for each cue state.",
+        "camera": "Block moves against a cue timeline rather than generic continuous illumination.",
+        "lens_distance": "Use distance to preserve action readability during low-information states.",
+        "lighting": "Program repeatable intensity and source changes with rehearsal markers.",
+        "color": "Let color changes identify source or ontology only when they alter the action.",
+        "production_design": "Integrate controllable screens, surfaces, and occluders into the set.",
+        "performance": "Give performers cueable beats that remain playable without final VFX.",
+        "edit_sound": "Build cue timing with sound or music early, then preserve room for impact and disorientation."
+      },
+      "audience_effect": {
+        "immediate": "The viewer experiences uncertainty without losing the conflict.",
+        "inference": "The environment is manipulating perception alongside the combatants.",
+        "aftereffect": "Action is remembered as a sequence of changing truths rather than continuous motion."
+      },
+      "transfer": {
+        "rule": "When visibility changes meaning, previsualize light as choreography and edit structure.",
+        "best_used_when": "Holograms, alarms, power failure, projection, clubs, emergency systems, or AI-generated action require controlled reveals.",
+        "failure_boundary": "It becomes a music-video effect when cue changes do not alter threat, identity, or tactical possibility.",
+        "anti_imitation": "Do not copy an Elvis hologram, source music, casino setting, or the source fight's timing.",
+        "ablation_test": "Replace the cue map with constant light; the scene should lose specific information turns, not merely visual excitement."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_br2049_pdf",
+          "locator": "Production account of storyboarding the hologram fight with music and previsualizing programmed lighting states.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "The mechanism transfers cue causality, not the source sequence's iconography."
+      }
+    },
+    {
+      "record_id": "cad_arrival_memory_proximity_revision",
+      "work": {"title": "Arrival", "year": 2016, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Bradford Young"}
+      ],
+      "source_ids": ["src_asc_arrival"],
+      "problem_tags": ["memory", "emotional-distance", "look-test-failure", "subjectivity"],
+      "stage_tags": ["look-development", "dailies-review", "shot-design", "performance"],
+      "format_tags": ["feature", "short", "commercial"],
+      "emotion_tags": ["tenderness", "loss", "foreknowledge"],
+      "visual_tags": ["close-proximity", "vintage-lens", "underexposure", "skin"],
+      "conditions": {
+        "entry_state": "A memory or private emotional image looks attractive but does not feel inhabited.",
+        "story_job": "Make recollection arrive as bodily contact rather than an illustrated past.",
+        "audience_knowledge": "The viewer reads the image as personal but has not yet understood its temporal status.",
+        "constraints": "The visual distinction must support later recontextualization without announcing it."
+      },
+      "decision": {
+        "chosen": "After reviewing failed dailies, move physically closer, change lens behavior, and allow more fragile exposure.",
+        "rejected_alternative": "Keep the original distance and intensify diffusion or color treatment.",
+        "why": "The missing quality was relationship, not prettiness; proximity changed how the image was experienced."
+      },
+      "image_logic": {
+        "function": "Make memory tactile and present-tense.",
+        "relations": "The camera occupies intimate family distance instead of observing a recollection.",
+        "attention": "Skin, breath, partial gestures, and shallow relational fragments outrank explanatory geography.",
+        "material_argument": "Older lens behavior and restrained exposure soften certainty without erasing physical detail.",
+        "exit_pressure": "The fragment ends before it becomes a complete answer, preserving emotional pull."
+      },
+      "craft": {
+        "composition": "Favor relational fragments and partial bodies over illustrative master shots.",
+        "camera": "Move close enough that camera presence changes performance and viewer intimacy.",
+        "lens_distance": "Treat focal character and physical distance as one emotional choice.",
+        "lighting": "Accept controlled fragility and underexposure when it supports intimacy, while protecting essential face information.",
+        "color": "Let muted color support temporal ambiguity; do not make it the only memory code.",
+        "production_design": "Use ordinary domestic detail that can survive temporal reinterpretation.",
+        "performance": "Capture behavior that feels ongoing rather than posed as remembrance.",
+        "edit_sound": "Enter and leave on sensation or relational interruption, not complete exposition."
+      },
+      "audience_effect": {
+        "immediate": "The viewer feels close to a life before understanding its chronology.",
+        "inference": "The image is emotionally true even if its temporal category is uncertain.",
+        "aftereffect": "Later knowledge turns prior tenderness into chosen pain."
+      },
+      "transfer": {
+        "rule": "When a memory look fails, test the camera-subject relationship before adding more treatment.",
+        "best_used_when": "Memory, dreamlike intimacy, family fragments, grief, or future recollection must remain emotionally credible.",
+        "failure_boundary": "Close proximity becomes sentimental coercion when the scene has no specific behavior or relational debt.",
+        "anti_imitation": "Do not copy hazy domestic imagery, circular language motifs, alien context, or the source film's muted palette.",
+        "ablation_test": "Use identical grade and lighting at two camera distances; the stronger version should change intimacy before any look adjustment."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_arrival",
+          "locator": "Account of early memory dailies not working and the subsequent shift to closer proximity, older lenses, and more fragile exposure.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary cinematographer production account; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "The entry preserves the failed-test revision because process evidence is more transferable than a final palette."
+      }
+    },
+    {
+      "record_id": "cad_arrival_chamber_light_progression",
+      "work": {"title": "Arrival", "year": 2016, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Bradford Young"}
+      ],
+      "source_ids": ["src_asc_arrival"],
+      "problem_tags": ["threshold", "single-source-light", "encounter", "emotional-progression"],
+      "stage_tags": ["production-design", "lighting", "sequence-arc"],
+      "format_tags": ["feature", "short", "commercial", "installation"],
+      "emotion_tags": ["fear", "reverence", "trust"],
+      "visual_tags": ["large-source", "backlight", "contrast-progression", "silhouette"],
+      "conditions": {
+        "entry_state": "Characters repeatedly enter an overwhelming unknown space.",
+        "story_job": "Make each return alter the relationship from threat toward communication.",
+        "audience_knowledge": "The viewer learns the space with the characters.",
+        "constraints": "The architecture remains stable, so the emotional arc must emerge from use and light behavior."
+      },
+      "decision": {
+        "chosen": "Organize the chamber around one dominant source whose hardness, contrast, and gentleness evolve with the encounter.",
+        "rejected_alternative": "Add more fixtures and visual detail on each return to signal progress.",
+        "why": "A stable source lets changed relation, not decorative escalation, carry the arc."
+      },
+      "image_logic": {
+        "function": "Turn a threshold from threat into fragile contact.",
+        "relations": "Humans begin as dark figures against an unreadable source and gradually gain relational detail.",
+        "attention": "The source first overwhelms bodies, then permits faces, hands, and response to matter.",
+        "material_argument": "Scale, haze, glass, suit surfaces, and source softness measure access.",
+        "exit_pressure": "Each encounter leaves one visual permission that the next visit can expand or revoke."
+      },
+      "craft": {
+        "composition": "Repeat spatial anchors so changes in relation remain comparable.",
+        "camera": "Let movement toward the source correspond to earned understanding.",
+        "lens_distance": "Begin with bodies as vulnerable scale markers and move toward relational proximity only when trust changes.",
+        "lighting": "Vary quality and contrast within one credible source system.",
+        "color": "Keep hue subordinate to access, separation, and source behavior.",
+        "production_design": "Design a threshold and receiving surface that can support repeated states without redesign.",
+        "performance": "Tie posture, breathing, and approach speed to the current light permission.",
+        "edit_sound": "Repeat sonic structure with altered density so return visits feel cumulative."
+      },
+      "audience_effect": {
+        "immediate": "The same room feels different because the relationship has changed.",
+        "inference": "Understanding is spatial permission, not merely decoded information.",
+        "aftereffect": "A later rupture hurts because the environment had visibly learned gentleness."
+      },
+      "transfer": {
+        "rule": "For repeated encounters, let one stable source system change its relationship to bodies instead of adding new spectacle.",
+        "best_used_when": "First contact, interrogation rooms, hospital thresholds, sacred spaces, product reveal rooms, or recurring institutional encounters.",
+        "failure_boundary": "The progression fails if light changes are not tied to behavior, knowledge, or access.",
+        "anti_imitation": "Do not copy a white alien screen, hazmat suits, fog chamber, or the source film's monumental geometry.",
+        "ablation_test": "Shuffle the light states across visits; the intended order should be the only one that tracks earned relational access."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_arrival",
+          "locator": "Production account of the chamber's massive single source and its transition from harder contrast toward greater delicacy.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary cinematographer production account; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "The transferable unit is repeated-source relational progression."
+      }
+    },
+    {
+      "record_id": "cad_fargo_storyboard_as_dialogue",
+      "work": {"title": "Fargo", "year": 1996, "format": "feature"},
+      "creators": [
+        {"role": "Directors", "name": "Joel Coen and Ethan Coen"},
+        {"role": "Cinematographer", "name": "Roger Deakins"}
+      ],
+      "source_ids": ["src_asc_fargo"],
+      "problem_tags": ["storyboard", "location-change", "coverage", "adaptation"],
+      "stage_tags": ["storyboard", "location-scout", "blocking", "production"],
+      "format_tags": ["feature", "short", "commercial"],
+      "emotion_tags": ["deadpan", "dread", "awkwardness"],
+      "visual_tags": ["spatial-clarity", "negative-space", "practical-light", "weather"],
+      "conditions": {
+        "entry_state": "A carefully designed board meets a location whose real geometry offers a better scene.",
+        "story_job": "Preserve dramatic intention while improving physical truth.",
+        "audience_knowledge": "The viewer needs precise tone and geography, not proof that the board was obeyed.",
+        "constraints": "Schedule and coverage remain bounded."
+      },
+      "decision": {
+        "chosen": "Use boards to settle intention and department dialogue, then revise them when location and blocking reveal a stronger relation.",
+        "rejected_alternative": "Treat the storyboard as a shot-by-shot command regardless of discovered geography.",
+        "why": "Previsualization is valuable when it sharpens the problem; it becomes harmful when it suppresses better evidence."
+      },
+      "image_logic": {
+        "function": "Protect the scene's dramatic geometry through changing production conditions.",
+        "relations": "Character distance and environmental emptiness remain the invariant, even if exact angles change.",
+        "attention": "The revised frame preserves the active transaction and tonal contradiction.",
+        "material_argument": "Snow, practical interiors, roads, and available architecture influence the final grammar.",
+        "exit_pressure": "The shot ends on the intended power or information turn, not on fidelity to a drawing."
+      },
+      "craft": {
+        "composition": "Define relational invariants before exact frame coordinates.",
+        "camera": "Re-scout from the dramatic objective and available geography.",
+        "lens_distance": "Preserve emotional distance even when physical setup changes.",
+        "lighting": "Adapt from practical or natural source conditions discovered on location.",
+        "color": "Let environment and costume maintain separation without forcing a preset.",
+        "production_design": "Treat real location behavior as evidence and modify only what advances the invariant.",
+        "performance": "Allow blocking to use doors, furniture, weather, and awkward distances naturally.",
+        "edit_sound": "Keep cut points tied to transaction; record location sound conditions that may improve deadpan or threat."
+      },
+      "audience_effect": {
+        "immediate": "The scene feels exact without feeling diagrammed.",
+        "inference": "The world resists the characters in specific, ordinary ways.",
+        "aftereffect": "Tone survives because production choices serve relation rather than illustration."
+      },
+      "transfer": {
+        "rule": "Storyboard the invariant and intended turn; let real geography revise the drawing when it offers stronger causality.",
+        "best_used_when": "Low-budget shorts, location-led commercials, weather-dependent scenes, or AI previs must survive changed assets.",
+        "failure_boundary": "Adaptability becomes indecision when no invariant, coverage floor, or cut value was defined.",
+        "anti_imitation": "Do not copy snow fields, deadpan wide shots, regional iconography, or the source film's crime tone.",
+        "ablation_test": "Compare strict-board and location-revised versions against the same dramatic invariant, not against visual similarity."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_fargo",
+          "locator": "Production discussion of refining boards with the cinematographer and discarding or adapting them when the location suggested a stronger solution.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production account; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Record captures decision process and invariants rather than a Fargo look."
+      }
+    },
+    {
+      "record_id": "cad_barry_lyndon_reference_transformation",
+      "work": {"title": "Barry Lyndon", "year": 1975, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Stanley Kubrick"},
+        {"role": "Cinematographer", "name": "John Alcott"}
+      ],
+      "source_ids": ["src_asc_barry_lyndon"],
+      "problem_tags": ["historical-reference", "painterly-image", "dimensionality", "look-testing"],
+      "stage_tags": ["research", "look-development", "lighting", "production-design"],
+      "format_tags": ["feature", "short", "commercial", "period"],
+      "emotion_tags": ["distance", "melancholy", "formality"],
+      "visual_tags": ["side-light", "natural-light", "candlelight", "period-materials"],
+      "conditions": {
+        "entry_state": "A period or painterly reference is visually authoritative but dramatically too flat for moving bodies.",
+        "story_job": "Retain historical texture while giving faces and rooms enough dimensional life.",
+        "audience_knowledge": "The viewer should feel a coherent period world, not recognize a copied painting.",
+        "constraints": "Costume, architecture, exposure, source logic, and performance must work together."
+      },
+      "decision": {
+        "chosen": "Study the reference, identify what fails in cinematic space, and transform it through side light, testing, and period material behavior.",
+        "rejected_alternative": "Reproduce the reference's flat frontal illumination and composition as a prestige citation.",
+        "why": "A source image solves a different problem; cinema must preserve bodies, movement, duration, and scene function."
+      },
+      "image_logic": {
+        "function": "Make historical formality physically dimensional.",
+        "relations": "Side light separates faces, costume, and architecture while maintaining social rigidity.",
+        "attention": "The eye moves from status arrangement to subtle facial volume.",
+        "material_argument": "Fabric, candle flame, daylight, wall finish, and period architecture determine how the image can live.",
+        "exit_pressure": "Movement through the source reveals changing rank or emotional distance."
+      },
+      "craft": {
+        "composition": "Borrow relational order from visual history, then redesign for blocking and duration.",
+        "camera": "Choose position from status and movement, not from matching a single canvas.",
+        "lens_distance": "Protect group hierarchy while allowing faces to retain volume.",
+        "lighting": "Test side direction, practical fire, and natural source behavior against actual costume and set.",
+        "color": "Treat pigment, fabric, and source spectrum as material evidence, not sampled swatches.",
+        "production_design": "Build or select period surfaces that respond credibly to the intended sources.",
+        "performance": "Let etiquette and stillness carry pressure without turning actors into figures in a tableau.",
+        "edit_sound": "Use duration to expose social ritual and discomfort rather than only display composition."
+      },
+      "audience_effect": {
+        "immediate": "The image feels historically coherent yet inhabited.",
+        "inference": "Beauty is part of the social prison, not a detachable ornament.",
+        "aftereffect": "Formal images accumulate moral chill because people remain dimensional inside them."
+      },
+      "transfer": {
+        "rule": "Use references to expose a design problem, then transform what cannot survive motion, bodies, and scene pressure.",
+        "best_used_when": "Period work, editorial fashion, painterly commercials, tableaux, or art-historical briefs risk becoming quotation.",
+        "failure_boundary": "Transformation becomes arbitrary when it abandons the reference's underlying social or material logic.",
+        "anti_imitation": "Do not copy candlelit rooms, zooms, aristocratic blocking, or any specific painting composition.",
+        "ablation_test": "Compare a literal reconstruction with a transformed version during actor movement; the latter should preserve the reference's argument with better relational clarity."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_barry_lyndon",
+          "locator": "Archival account of studying period painters, finding their light too flat for the intended image, and developing greater side direction through tests.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary archival craft account; no artwork or frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "This is an anti-copy reference method, not a Barry Lyndon preset."
+      }
+    },
+    {
+      "record_id": "cad_et_time_of_day_emotional_state",
+      "work": {"title": "E.T. the Extra-Terrestrial", "year": 1982, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Steven Spielberg"},
+        {"role": "Cinematographer", "name": "Allen Daviau"}
+      ],
+      "source_ids": ["src_asc_et"],
+      "problem_tags": ["time-of-day", "emotional-transition", "small-space", "continuity"],
+      "stage_tags": ["schedule", "lighting", "production-design", "sequence-arc"],
+      "format_tags": ["feature", "short", "commercial", "family"],
+      "emotion_tags": ["wonder", "separation", "tenderness"],
+      "visual_tags": ["source-continuity", "color-state", "interior-depth", "silhouette"],
+      "conditions": {
+        "entry_state": "A small practical environment must carry a large emotional progression.",
+        "story_job": "Let time and light turn ordinary space into discovery, refuge, and farewell.",
+        "audience_knowledge": "The viewer knows the location but experiences its meaning changing.",
+        "constraints": "The visual arc must remain continuous across schedule, set, and effects work."
+      },
+      "decision": {
+        "chosen": "Design a time-of-day and source-continuity arc in partnership with production design, reserving a distinct color state for the emotional threshold.",
+        "rejected_alternative": "Light each scene for standalone beauty and create the emotional turn through score alone.",
+        "why": "Repeated space gains memory when its source logic evolves coherently with the relationship."
+      },
+      "image_logic": {
+        "function": "Make ordinary domestic space accumulate emotional history.",
+        "relations": "Light isolates children from adult systems, then opens or closes their shared refuge.",
+        "attention": "Source direction and selective warmth guide faces, hands, and the nonhuman presence.",
+        "material_argument": "Closets, windows, practicals, smoke, plants, and suburban surfaces give wonder a lived container.",
+        "exit_pressure": "A final color or time state marks that the shared world cannot remain."
+      },
+      "craft": {
+        "composition": "Use child-height relations and partial adult presence to preserve viewpoint.",
+        "camera": "Let the environment reveal wonder through movement rather than presenting a polished display.",
+        "lens_distance": "Stay within relational distance as scale and effects change.",
+        "lighting": "Track believable source and time progression; use a special state only at an earned threshold.",
+        "color": "Reserve color change for altered relationship or departure, not constant sentiment.",
+        "production_design": "Choose textures and practical sources that can support discovery, concealment, and farewell.",
+        "performance": "Protect spontaneous reaction and shared looking.",
+        "edit_sound": "Let quiet domestic sounds establish normality before sound and score widen the emotional scale."
+      },
+      "audience_effect": {
+        "immediate": "A modest room feels emotionally expansive.",
+        "inference": "Wonder belongs to the children's way of attending, not only the creature.",
+        "aftereffect": "The final visual state carries the memory of earlier refuge."
+      },
+      "transfer": {
+        "rule": "In a repeated small space, use source and time continuity to accumulate relationship before reserving one distinct state for irreversible change.",
+        "best_used_when": "Family shorts, intimate fantasy, product rituals, bedrooms, workshops, or a farewell in a familiar place.",
+        "failure_boundary": "The special color state becomes sentimental branding if no prior visual baseline has accumulated.",
+        "anti_imitation": "Do not copy bicycle silhouettes, suburban fog, low child-height adults, or the source film's farewell color.",
+        "ablation_test": "Remove the final special state; if earlier source progression has not built memory, the design was relying on a decorative climax."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_et",
+          "locator": "Production discussion of time-of-day, lighting continuity, small-space production value, and a distinct farewell color state.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Mechanism is emotional source continuity, not nostalgia styling."
+      }
+    },
+    {
+      "record_id": "cad_the_killer_control_camera_regime",
+      "work": {"title": "The Killer", "year": 2023, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "David Fincher"},
+        {"role": "Cinematographer", "name": "Erik Messerschmidt"}
+      ],
+      "source_ids": ["src_asc_the_killer"],
+      "problem_tags": ["character-control", "camera-regime", "breakdown", "subjectivity"],
+      "stage_tags": ["visual-thesis", "shot-design", "camera-movement", "edit"],
+      "format_tags": ["feature", "short", "commercial"],
+      "emotion_tags": ["control", "anxiety", "failure"],
+      "visual_tags": ["locked-camera", "handheld", "precision", "deviation"],
+      "conditions": {
+        "entry_state": "A highly controlled protagonist's internal stability changes before they admit it.",
+        "story_job": "Externalize the gap between self-image and actual control.",
+        "audience_knowledge": "The viewer understands the protagonist's ritual and can detect deviations.",
+        "constraints": "The camera change must be rule-based enough to register without commentary."
+      },
+      "decision": {
+        "chosen": "Establish a rigid camera regime under perceived control and loosen it only when control genuinely degrades.",
+        "rejected_alternative": "Use handheld movement throughout to create generic tension.",
+        "why": "Deviation has meaning only after a stable baseline teaches the audience what control looks like."
+      },
+      "image_logic": {
+        "function": "Measure the protagonist's control rather than illustrate mood.",
+        "relations": "Stable geometry places the world under procedure; looseness lets the world resist.",
+        "attention": "Controlled frames make small errors visible; unstable frames redistribute attention under failure.",
+        "material_argument": "Tripod precision, repeatable marks, and later bodily correction turn technique into evidence.",
+        "exit_pressure": "A camera deviation predicts a decision error or loss of tactical ownership."
+      },
+      "craft": {
+        "composition": "Define a repeatable baseline of geometry, headroom, and movement permission.",
+        "camera": "Change support or movement only when the control state changes.",
+        "lens_distance": "Keep distance disciplined until loss of control changes the viewer-subject relationship.",
+        "lighting": "Avoid using lighting fluctuation to duplicate the same state change unless it has world cause.",
+        "color": "Keep palette independent from the control metric unless the environment itself changes.",
+        "production_design": "Build repeatable lines, thresholds, and obstacles that can first obey and later resist the plan.",
+        "performance": "Use corrections, missed timing, breath, and scanning to justify camera deviation.",
+        "edit_sound": "Break rhythmic regularity at the same causal moment, not merely for excitement."
+      },
+      "audience_effect": {
+        "immediate": "Minor deviations become threatening.",
+        "inference": "The protagonist's procedure is a fragile belief system.",
+        "aftereffect": "The viewer measures later confidence against the body and camera's earlier loss."
+      },
+      "transfer": {
+        "rule": "Assign camera stability to a measurable character condition and reserve deviation for its causal breach.",
+        "best_used_when": "Experts, rituals, heists, performance anxiety, sports, product precision, or institutional procedure drive the scene.",
+        "failure_boundary": "It becomes a gimmick if the camera changes before the audience learns the baseline or without a state change.",
+        "anti_imitation": "Do not copy clinical coolness, assassin procedure, digital cleanliness, or the source film's exact support choices.",
+        "ablation_test": "Randomize stable and loose shots; only the rule-based version should predict the protagonist's loss of control."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_the_killer",
+          "locator": "Creator conversation describing rigid versus looser camera behavior according to the protagonist's degree of control.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary director-cinematographer conversation; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Entry encodes a state-dependent camera rule, not a Fincher look."
+      }
+    },
+    {
+      "record_id": "cad_parasite_class_source_ecology",
+      "work": {"title": "Parasite", "year": 2019, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Bong Joon-ho"},
+        {"role": "Cinematographer", "name": "Hong Kyung-pyo"},
+        {"role": "Production Designer", "name": "Lee Ha-jun"}
+      ],
+      "source_ids": ["src_arri_parasite"],
+      "problem_tags": ["class", "world-building", "source-lighting", "spatial-system"],
+      "stage_tags": ["production-design", "lighting", "location-design", "visual-thesis"],
+      "format_tags": ["feature", "short", "commercial", "series"],
+      "emotion_tags": ["aspiration", "shame", "entrapment"],
+      "visual_tags": ["daylight-access", "fluorescent", "tungsten", "architecture", "verticality"],
+      "conditions": {
+        "entry_state": "Two social worlds must feel different without arbitrary luxury and poverty filters.",
+        "story_job": "Make class legible as access to space, daylight, control, and maintenance.",
+        "audience_knowledge": "The viewer should infer the system before characters state it.",
+        "constraints": "Both worlds must remain believable and photographically coherent."
+      },
+      "decision": {
+        "chosen": "Give each class environment a different ecology of realistic light sources, daylight access, architecture, and controllability.",
+        "rejected_alternative": "Grade the wealthy world warm and the poor world green while leaving source and space unchanged.",
+        "why": "Class is experienced through infrastructure and control; a color split alone turns system into label."
+      },
+      "image_logic": {
+        "function": "Make social position visible as environmental permission.",
+        "relations": "Bodies in the lower space compete with fixtures and partial daylight; bodies in the upper space command broad controlled light and sightlines.",
+        "attention": "Windows, ceilings, and source direction reveal who owns space and who borrows it.",
+        "material_argument": "Concrete, glass, fixtures, moisture, and maintenance quality encode unequal resources.",
+        "exit_pressure": "Movement between levels changes not only color but access, exposure, and visibility."
+      },
+      "craft": {
+        "composition": "Use height, thresholds, windows, and obstruction to stage access.",
+        "camera": "Let routes teach the class system before close coverage takes over.",
+        "lens_distance": "Preserve enough architecture for bodies to remain socially located.",
+        "lighting": "Derive contrast from the amount, direction, and controllability of plausible sources.",
+        "color": "Let fixture ecology and materials produce differences; grading refines rather than invents them.",
+        "production_design": "Treat window position, ceiling height, drainage, storage, finish, and repair as class evidence.",
+        "performance": "Make characters adapt posture, speed, and attention to each environment's rules.",
+        "edit_sound": "Use footsteps, appliances, rain, doors, and vertical transitions to reinforce infrastructure."
+      },
+      "audience_effect": {
+        "immediate": "The viewer feels unequal access before naming it.",
+        "inference": "Wealth includes control over light, privacy, and what can remain unseen.",
+        "aftereffect": "Later reversals reclassify familiar architecture as a mechanism of exclusion."
+      },
+      "transfer": {
+        "rule": "Encode social difference through source ecology and spatial permission before separating palettes.",
+        "best_used_when": "Class, institution, workplace hierarchy, housing, retail, hospitality, or brand-access stories depend on unequal environments.",
+        "failure_boundary": "It becomes stereotype when one world is simply ugly and the other beautiful without causal infrastructure.",
+        "anti_imitation": "Do not copy a semi-basement, modernist house, stair motif, flood, or the source film's genre turns.",
+        "ablation_test": "Normalize the grade; the architecture, daylight access, and source ecology should still communicate unequal control."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_arri_parasite",
+          "locator": "Production account of the set's controllable light and the distinct realistic source environments for the semi-basement and wealthy house.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary crew and manufacturer production account; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Record attributes the visual system across directing, cinematography, and production design."
+      }
+    },
+    {
+      "record_id": "cad_roma_monochrome_separation",
+      "work": {"title": "Roma", "year": 2018, "format": "feature"},
+      "creators": [
+        {"role": "Director and Cinematographer", "name": "Alfonso Cuarón"},
+        {"role": "Production Designer", "name": "Eugenio Caballero"}
+      ],
+      "source_ids": ["src_asc_roma"],
+      "problem_tags": ["black-and-white", "tonal-separation", "production-design", "long-take"],
+      "stage_tags": ["look-development", "production-design", "costume", "color"],
+      "format_tags": ["feature", "short", "commercial", "period"],
+      "emotion_tags": ["memory", "observation", "distance"],
+      "visual_tags": ["grayscale", "tonal-isolation", "deep-focus", "lateral-movement"],
+      "conditions": {
+        "entry_state": "A monochrome project risks muddy separation or nostalgic imitation.",
+        "story_job": "Create precise present-tense observation while drawing from memory.",
+        "audience_knowledge": "The viewer must scan social and domestic detail inside long compositions.",
+        "constraints": "Costume, set, skin, sky, and practical surfaces must separate after the monochrome transform."
+      },
+      "decision": {
+        "chosen": "Capture rich color information while monitoring the intended black-and-white result, and design production elements for tonal separation.",
+        "rejected_alternative": "Choose colors by eye on set and assume desaturation will preserve hierarchy.",
+        "why": "Different hues can collapse to the same luminance; monochrome composition begins before grading."
+      },
+      "image_logic": {
+        "function": "Keep a dense social world readable without color labels.",
+        "relations": "Bodies remain distinct from walls, uniforms, streets, and crowds across deep frames.",
+        "attention": "Luminance, motion, depth, and blocking replace hue as primary routing cues.",
+        "material_argument": "Reflectance, texture, wetness, smoke, tile, fabric, and sky build the tonal world.",
+        "exit_pressure": "Long lateral or observational movement lets new social information enter without losing the original field."
+      },
+      "craft": {
+        "composition": "Plan foreground, middle, and background separation in luminance and motion.",
+        "camera": "Use observational movement that allows the environment to reveal consequence.",
+        "lens_distance": "Protect spatial relations and social context rather than extracting isolated portraits.",
+        "lighting": "Shape tonal separation and source direction while preserving a broad naturalistic world.",
+        "color": "Record and manage color data as input to monochrome rendering; do not sample the final gray image as a palette.",
+        "production_design": "Test costume and surfaces through the intended monochrome transform before approval.",
+        "performance": "Allow behavior to coexist with background life without losing the active subject.",
+        "edit_sound": "Let offscreen life and long-duration movement expand memory beyond the frame."
+      },
+      "audience_effect": {
+        "immediate": "The viewer can explore a dense frame without visual mud.",
+        "inference": "Memory is being reconstructed with present-tense precision rather than sepia nostalgia.",
+        "aftereffect": "Peripheral social details remain emotionally active after the central action passes."
+      },
+      "transfer": {
+        "rule": "For monochrome work, design separation in capture, costume, set, and light before the final transform.",
+        "best_used_when": "Black-and-white narrative, archival-style advertising, restrained memory, documentary reconstruction, or high-density long takes.",
+        "failure_boundary": "It fails when tonal clarity becomes polished sterility and erases material or social complexity.",
+        "anti_imitation": "Do not copy wide lateral pans, domestic autobiography, period Mexico, or the source film's digital monochrome finish.",
+        "ablation_test": "Preview approved costume and set combinations through the target transform; reject pairs that separate in hue but collapse in luminance."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_roma",
+          "locator": "Production discussion of capturing color while viewing black-and-white and coordinating design choices for tonal isolation.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Record separates color-capture practice from the final display-referred monochrome image."
+      }
+    },
+    {
+      "record_id": "cad_chungking_spatial_improvisation",
+      "work": {"title": "Chungking Express", "year": 1994, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Wong Kar-wai"},
+        {"role": "Cinematographer", "name": "Christopher Doyle"}
+      ],
+      "source_ids": ["src_bfi_chungking_express"],
+      "problem_tags": ["location-constraint", "improvisation", "performance", "energy"],
+      "stage_tags": ["location-scout", "blocking", "shot-design", "production"],
+      "format_tags": ["feature", "short", "music-video", "commercial"],
+      "emotion_tags": ["restlessness", "loneliness", "desire"],
+      "visual_tags": ["available-light", "crowd", "proximity", "motion-smear"],
+      "conditions": {
+        "entry_state": "A fast, location-led production cannot force the planned performance or camera setup.",
+        "story_job": "Preserve emotional immediacy without disguising the real space.",
+        "audience_knowledge": "The viewer should feel contingency as part of the character's life.",
+        "constraints": "Time, crowd, permission, available light, and actor comfort are limited."
+      },
+      "decision": {
+        "chosen": "Change situation, position, or space until the available condition releases the desired behavior.",
+        "rejected_alternative": "Force the actor and location to reproduce a prewritten image under worsening conditions.",
+        "why": "Improvisation works when it relocates the dramatic problem, not when it abandons intention."
+      },
+      "image_logic": {
+        "function": "Make contingency visible as emotional life.",
+        "relations": "Bodies are alternately pressed by crowds and isolated inside dense public space.",
+        "attention": "Movement, proximity, color sources, and occlusion create a live search for connection.",
+        "material_argument": "Narrow counters, fluorescent streets, reflective glass, and passing bodies constrain intimacy.",
+        "exit_pressure": "The frame feels as if the city may interrupt or redirect the encounter at any moment."
+      },
+      "craft": {
+        "composition": "Use available boundaries and occluders as relationship pressure.",
+        "camera": "Find a workable emotional position inside the location instead of imposing an idealized master.",
+        "lens_distance": "Adapt proximity to what the actor and crowd can sustain.",
+        "lighting": "Accept and shape available sources when control would kill immediacy.",
+        "color": "Treat mixed urban color as local source evidence, not a universal romance preset.",
+        "production_design": "Reposition behavior among existing counters, corridors, windows, and traffic rather than overbuilding.",
+        "performance": "Change the situation when performance is blocked; preserve actor responsiveness.",
+        "edit_sound": "Let repetition, ambient interruption, and temporal compression carry subjective energy."
+      },
+      "audience_effect": {
+        "immediate": "The scene feels discovered in real time.",
+        "inference": "Characters are improvising survival and intimacy inside a city that does not pause.",
+        "aftereffect": "Ordinary spaces retain the trace of near connection."
+      },
+      "transfer": {
+        "rule": "Under real constraints, preserve the emotional transaction by changing spatial conditions before forcing a planned image.",
+        "best_used_when": "Street work, documentary-fiction hybrids, tiny crews, live events, social shorts, or fragile performances.",
+        "failure_boundary": "Improvisation becomes incoherence when the scene transaction, screen direction, or exit state is not protected.",
+        "anti_imitation": "Do not copy step-printing, neon Hong Kong, pop-song repetition, fast shutter effects, or the source film's romantic fragments.",
+        "ablation_test": "Compare forced blocking with a spatially adapted take; the latter must improve behavior while retaining the same transaction and editorial handoff."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_bfi_chungking_express",
+          "locator": "Cinematographer interview on the fast, ad hoc production and changing situation or space when a planned condition would not work.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary cinematographer interview; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "The mechanism is constraint-responsive staging, not a Wong Kar-wai visual filter."
+      }
+    },
+    {
+      "record_id": "cad_blade_runner_world_derived_contrast",
+      "work": {"title": "Blade Runner", "year": 1982, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Ridley Scott"},
+        {"role": "Cinematographer", "name": "Jordan Cronenweth"}
+      ],
+      "source_ids": ["src_asc_blade_runner"],
+      "problem_tags": ["world-building", "atmosphere", "contrast", "crowd"],
+      "stage_tags": ["visual-thesis", "production-design", "lighting", "crowd-design"],
+      "format_tags": ["feature", "short", "commercial", "science-fiction"],
+      "emotion_tags": ["oppression", "paranoia", "dehumanization"],
+      "visual_tags": ["backlight", "smoke", "rain", "neon", "crowd-deemphasis"],
+      "conditions": {
+        "entry_state": "A dense future city needs visual pressure that grows from its world conditions.",
+        "story_job": "Make pollution, crowding, commerce, and institutional power affect every encounter.",
+        "audience_knowledge": "The viewer must read a functioning but hostile ecosystem.",
+        "constraints": "Atmosphere and contrast must preserve subject hierarchy and continuity."
+      },
+      "decision": {
+        "chosen": "Derive backlight, smoke, rain, darkness, crowd treatment, and pulsing sources from the city's environmental and commercial systems.",
+        "rejected_alternative": "Layer familiar noir and neon motifs without a causal world model.",
+        "why": "Style becomes coherent when every visual pressure appears to be produced by the same society."
+      },
+      "image_logic": {
+        "function": "Make the city act on bodies.",
+        "relations": "Individuals emerge briefly from a largely de-emphasized human flow while institutions dominate scale and source.",
+        "attention": "Backlight, moving beams, and local neon isolate evidence inside atmospheric clutter.",
+        "material_argument": "Rain, exhaust, smoke, reflective streets, screens, and dense signage imply a polluted commercial ecology.",
+        "exit_pressure": "The environment keeps moving after the character exits, reducing individual importance."
+      },
+      "craft": {
+        "composition": "Layer institutional scale, anonymous flow, and a temporary human target.",
+        "camera": "Let moving environmental sources and crowds interrupt clean observation.",
+        "lens_distance": "Maintain enough city pressure around close action to prevent generic portraiture.",
+        "lighting": "Motivate contrast through environmental systems and commercial sources.",
+        "color": "Use neon as a local source with rhythm and falloff, not an all-purpose cyberpunk palette.",
+        "production_design": "Connect weather, infrastructure, advertising, traffic, and maintenance into one ecology.",
+        "performance": "Make characters navigate crowd and source pressure rather than pose inside it.",
+        "edit_sound": "Keep public address, machinery, rain, and commerce active as institutional force."
+      },
+      "audience_effect": {
+        "immediate": "The city feels larger and more persistent than any person.",
+        "inference": "Environmental decay and commercial control are one system.",
+        "aftereffect": "Even intimate questions remain contaminated by the city's machinery."
+      },
+      "transfer": {
+        "rule": "Build atmosphere from world causes and let those causes affect hierarchy, behavior, and visibility.",
+        "best_used_when": "Science fiction, industrial worlds, night cities, institutional dystopia, or dense retail spectacle need coherence.",
+        "failure_boundary": "It collapses into generic cyberpunk when rain, smoke, neon, and backlight do not change action or reveal the social system.",
+        "anti_imitation": "Do not copy spinner lights, Venetian-blind shadows, rain-soaked neon streets, costume silhouettes, or the source film's production design.",
+        "ablation_test": "Remove each atmospheric element in turn; keep only those that carry a world cause, attention job, or behavioral consequence."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_blade_runner",
+          "locator": "Archival production account linking contrast, backlight, smoke, rain, crowd treatment, and pulsing neon to the film's world.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary archival production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Entry explicitly rejects generic cyberpunk surface transfer."
+      }
+    },
+    {
+      "record_id": "cad_war_worlds_invasion_color_arc",
+      "work": {"title": "War of the Worlds", "year": 2005, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Steven Spielberg"},
+        {"role": "Cinematographer", "name": "Janusz Kaminski"}
+      ],
+      "source_ids": ["src_asc_war_of_worlds"],
+      "problem_tags": ["sequence-color-arc", "disaster", "continuity", "natural-light"],
+      "stage_tags": ["schedule", "look-development", "sequence-arc", "lighting"],
+      "format_tags": ["feature", "short", "commercial", "disaster"],
+      "emotion_tags": ["normality", "panic", "aftermath"],
+      "visual_tags": ["daylight", "contamination", "desaturation", "environmental-change"],
+      "conditions": {
+        "entry_state": "A disaster sequence must transform the familiar world while remaining continuous with real locations.",
+        "story_job": "Let invasion or catastrophe visibly corrupt normal life.",
+        "audience_knowledge": "The viewer begins in recognizable daylight and tracks escalating rupture.",
+        "constraints": "Changing natural light, schedule, multiple locations, and effects must cut together."
+      },
+      "decision": {
+        "chosen": "Tie the color and light arc to stages of the invasion, scheduling production around actual light to preserve continuity before stylization.",
+        "rejected_alternative": "Shoot convenient coverage and impose a uniform disaster look afterward.",
+        "why": "Catastrophe has greater force when the ordinary baseline remains materially present inside its corruption."
+      },
+      "image_logic": {
+        "function": "Show normal reality being progressively contaminated.",
+        "relations": "Family bodies remain the scale and orientation anchor while the environment changes state.",
+        "attention": "Natural landmarks and familiar surfaces carry each new intrusion.",
+        "material_argument": "Sky, dust, streets, vehicles, skin, and debris transform under changing real light.",
+        "exit_pressure": "Each sequence state removes one degree of ordinary environmental stability."
+      },
+      "craft": {
+        "composition": "Keep recognizable spatial anchors inside escalating disorder.",
+        "camera": "Follow human survival decisions while allowing environment changes to enter the frame.",
+        "lens_distance": "Balance family proximity with enough surroundings to register contamination.",
+        "lighting": "Schedule and match real light first; augment and stylize around its direction.",
+        "color": "Design an ordered state progression rather than a global disaster grade.",
+        "production_design": "Track damage, dust, surface change, and lost normality across locations.",
+        "performance": "Let environmental evidence alter gaze, pace, and family distance before dialogue explains it.",
+        "edit_sound": "Use familiar ambience as a baseline, then subtract or corrupt it as the world changes."
+      },
+      "audience_effect": {
+        "immediate": "The impossible event feels attached to ordinary reality.",
+        "inference": "The world is changing faster than the family can update its model.",
+        "aftereffect": "Remaining traces of normal color and sound become emotionally charged."
+      },
+      "transfer": {
+        "rule": "For catastrophe, establish and preserve a real environmental baseline, then assign each color-light change to a specific stage of world corruption.",
+        "best_used_when": "Disaster, invasion, outbreak, institutional collapse, product failure, or environmental change must escalate clearly.",
+        "failure_boundary": "It becomes generic desaturation when the look changes without a corresponding physical or narrative state.",
+        "anti_imitation": "Do not copy ash, red vegetation, handheld family pursuit, alien machinery, or the source film's bleach treatment.",
+        "ablation_test": "List every look change beside its physical story event; remove any change that has no causal state transition."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_war_of_worlds",
+          "locator": "Production account of tying color and lighting progression to invasion stages and following real light for continuity.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Mechanism is an event-linked visual arc, not a disaster grade."
+      }
+    },
+    {
+      "record_id": "cad_br2049_character_scale_anchor",
+      "work": {"title": "Blade Runner 2049", "year": 2017, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Roger Deakins"}
+      ],
+      "source_ids": ["src_asc_br2049_pdf"],
+      "problem_tags": ["monumental-scale", "character-intimacy", "spectacle", "emotional-anchor"],
+      "stage_tags": ["visual-thesis", "shot-design", "coverage", "edit"],
+      "format_tags": ["feature", "short", "commercial", "science-fiction"],
+      "emotion_tags": ["awe", "loneliness", "vulnerability"],
+      "visual_tags": ["scale-contrast", "negative-space", "human-anchor", "architecture"],
+      "conditions": {
+        "entry_state": "A large environment or spectacle risks reducing the protagonist to a decorative silhouette.",
+        "story_job": "Preserve the private question while revealing overwhelming scale.",
+        "audience_knowledge": "The viewer must understand what the environment costs the character.",
+        "constraints": "Scale and intimacy must coexist without constant close-up coverage."
+      },
+      "decision": {
+        "chosen": "Design monumental frames around a continuous character relation and return attention to behavior, face, or tactile contact.",
+        "rejected_alternative": "Maximize scale in every shot and rely on music to supply emotion.",
+        "why": "Spectacle becomes dramatic only when the viewer can measure it against a person with an active need."
+      },
+      "image_logic": {
+        "function": "Make scale intensify loneliness or pressure.",
+        "relations": "Architecture dominates area while the character retains the decisive behavioral cue.",
+        "attention": "Scale establishes the condition, then a human action or light relation reclaims the eye.",
+        "material_argument": "Distance, atmosphere, texture, and body scale prove the environment's force.",
+        "exit_pressure": "The large frame hands off to a more intimate consequence rather than another vista."
+      },
+      "craft": {
+        "composition": "Use negative space and architecture to pressure a legible human objective.",
+        "camera": "Choose when the viewer observes scale and when the camera returns to private consequence.",
+        "lens_distance": "Do not use a distant body unless gesture, silhouette, or downstream cut preserves emotional ownership.",
+        "lighting": "Separate the human anchor through motivated light or movement, not arbitrary hero glow.",
+        "color": "Let environmental color support scale while protecting skin or action hierarchy.",
+        "production_design": "Give architecture a story function and a material relation to the body.",
+        "performance": "Use small, specific behavior as counterweight to environmental magnitude.",
+        "edit_sound": "Move between vast ambience and intimate tactile sound to preserve human scale."
+      },
+      "audience_effect": {
+        "immediate": "The world feels huge without becoming emotionally empty.",
+        "inference": "The character's private need is being tested by a system larger than them.",
+        "aftereffect": "Scale is remembered through the small action it forced."
+      },
+      "transfer": {
+        "rule": "Every monumental image must hand attention back to a character action, relation, or cost.",
+        "best_used_when": "Science fiction, architecture, landscape, vehicles, crowds, luxury products, or institutional scale threatens human stakes.",
+        "failure_boundary": "It fails when the character could be removed without changing the image's meaning.",
+        "anti_imitation": "Do not copy brutalist futurism, fog, giant statues, centered silhouettes, or the source film's pace.",
+        "ablation_test": "Remove the character or their action; if the image keeps the same dramatic meaning, the scale has not been anchored."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_br2049_pdf",
+          "locator": "Production discussion of maintaining close attention to character despite the film's large visual scale.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary production case study; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "The record avoids treating monumental scale as a standalone aesthetic."
+      }
+    },
+    {
+      "record_id": "cad_arrival_storyboard_not_prison",
+      "work": {"title": "Arrival", "year": 2016, "format": "feature"},
+      "creators": [
+        {"role": "Director", "name": "Denis Villeneuve"},
+        {"role": "Cinematographer", "name": "Bradford Young"}
+      ],
+      "source_ids": ["src_asc_arrival"],
+      "problem_tags": ["storyboard", "performance", "discovery", "visualization"],
+      "stage_tags": ["storyboard", "rehearsal", "shot-design", "production"],
+      "format_tags": ["feature", "short", "commercial", "ai-video"],
+      "emotion_tags": ["uncertainty", "discovery", "presence"],
+      "visual_tags": ["blocking", "camera-response", "rehearsal", "coverage"],
+      "conditions": {
+        "entry_state": "A high-concept sequence needs rigorous preparation but the actors and set may reveal better behavior.",
+        "story_job": "Keep the conceptual image system while preserving discovery and performance.",
+        "audience_knowledge": "The viewer needs clear rules and lived uncertainty at once.",
+        "constraints": "VFX and production dependencies require planning, but not every frame can be frozen early."
+      },
+      "decision": {
+        "chosen": "Use storyboards as a shared visualization language, then allow rehearsal and the set to alter the exact shot when the governing idea survives.",
+        "rejected_alternative": "Treat every panel as a locked deliverable and bend performance to match it.",
+        "why": "Preparation should protect the visual question, not eliminate discovery."
+      },
+      "image_logic": {
+        "function": "Hold conceptual clarity while allowing human uncertainty.",
+        "relations": "The planned relation between body, threshold, and unknown remains stable even as exact marks evolve.",
+        "attention": "The governing reveal and audience question survive revised blocking.",
+        "material_argument": "Real suit movement, gravity, set scale, and actor response refine the panel's abstraction.",
+        "exit_pressure": "The shot ends on the planned information change even if its path was discovered."
+      },
+      "craft": {
+        "composition": "Separate non-negotiable relation from negotiable frame detail.",
+        "camera": "Reposition in response to performance while protecting VFX and continuity anchors.",
+        "lens_distance": "Keep the intended viewer relation even if focal length or mark changes.",
+        "lighting": "Preserve source logic across discovered blocking.",
+        "color": "Keep look decisions subordinate to the governing visual question.",
+        "production_design": "Mark which spatial and VFX interfaces are fixed and which can support discovery.",
+        "performance": "Let actors solve physical uncertainty rather than reproduce a drawing.",
+        "edit_sound": "Protect entry, reveal, and exit beats; revise connective coverage as needed."
+      },
+      "audience_effect": {
+        "immediate": "The sequence feels designed and alive.",
+        "inference": "Characters are encountering the unknown rather than demonstrating previs.",
+        "aftereffect": "Conceptual imagery remains attached to credible human behavior."
+      },
+      "transfer": {
+        "rule": "Lock the visual question and interface constraints, not every incidental coordinate.",
+        "best_used_when": "VFX, AI-video, science fiction, choreography, product transformation, or constrained sets require both previs and performance.",
+        "failure_boundary": "Flexibility becomes expensive drift when VFX anchors, screen direction, duration, or exit state are undefined.",
+        "anti_imitation": "Do not copy alien thresholds, circular imagery, hazmat staging, or the source film's pacing.",
+        "ablation_test": "Ask whether a revised take preserves the same viewer question, information turn, and technical interfaces; reject it if only visual novelty improved."
+      },
+      "frame_evidence": [
+        {
+          "source_id": "src_asc_arrival",
+          "locator": "Production discussion of storyboards as visualization tools rather than a prison for the final scene.",
+          "image_policy": "link-only",
+          "image_path": null,
+          "source_quality": "Primary cinematographer production account; no frame pixels stored.",
+          "color_metadata": null
+        }
+      ],
+      "provenance": {
+        "analyzed_at": "2026-07-15",
+        "analyst": "hollywood-director-writer-agent",
+        "validation_status": "studied",
+        "confidence": "high",
+        "source_note": "Mechanism is compatible with AI-video continuity locks because it distinguishes invariants from negotiable detail."
+      }
+    }
+  ]
+}
