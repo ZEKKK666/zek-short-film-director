@@ -2,47 +2,41 @@
 
 # ZEK Short Film Director
 
-[中文](README.md) · [Download ZIP](https://github.com/ZEKKK666/zek-short-film-director/archive/refs/heads/main.zip) · [Feedback](https://github.com/ZEKKK666/zek-short-film-director/issues)
+You might have a product and a running time, but no opening shot. Or you might already have a rough cut with one awkward transition. Start with the part you need help with.
 
-A director and screenwriter agent for short films. Bring a location, a cast and a constraint. Work through alternate endings, dialogue, blocking, shot timing and sound with a file-aware AI assistant.
+[Download ZIP](https://github.com/ZEKKK666/zek-short-film-director/archive/refs/heads/main.zip) · [中文说明](README.md) · [Sample conversation in Chinese](examples/orange-jacket.md)
 
-## One More Mark
+## Try it with a 36-second product film
 
-A woman has to paint the room white before she moves out. One actor, sixty seconds, no dialogue or flashbacks. How do we see that she wants to stay?
+Extract the ZIP, keep the hidden `.agents` folder and open the folder containing [AGENTS.md](AGENTS.md) in Codex or another AI assistant that can read local files.
 
-The roller stops at a pencil mark. There are years of height marks on the wall. She copies them onto a long strip of paper. At seventeen, she runs out of marks.
+These prompts are adapted from *Orange Jacket*, a personal film study featuring the UGREEN DXP4800 GT. The interface and search results are illustrative.
 
-She takes off her shoes. Back to the wall, a book flat on her head. She tries to peek. The book slips.
+**Start with a brief.**
 
-This time she draws the line by feel.
+> Read AGENTS.md and answer in English. I have 36 seconds to show a photographer looking for a photo on a UGREEN DXP4800 GT. Landscape format, 3D product shots and an album interface. Give me two possible openings in a couple of sentences each.
 
-The roller goes straight through the spot where it stopped.
+**Pick the one you want to shoot.**
 
-[Read the seven-shot plan in Chinese](examples/one-more-mark.md). Ask the agent for an English version or cut the scene to four shots while keeping the slip.
+> Go with the photographer who remembers the orange jacket but can't remember the filename. No actors on screen. Give me a timed shot list with sound cues. End on a phone.
 
-## Try the scene
+**Revise just one shot.** Attach a frame from each side of the cut if you have them.
 
-Download and extract the whole project, including the hidden `.agents` folder. Open the directory containing [AGENTS.md](AGENTS.md) in Codex or another assistant with local file access. Send this prompt.
+> The jump from the star in the search box to the photos feels abrupt. Can we make it feel like one continuous camera move? Rewrite only seconds 17–22. Keep the music and the surrounding shots intact.
 
-```text
-Read AGENTS.md and follow the director role. Answer in English.
-One woman must repaint a room before moving out. She wants to stay.
-One minute, one actor, no dialogue, no flashbacks.
-Pitch two endings. Choose one and give me a timed shot list.
-For each shot, include the action, sound and what the viewer learns.
-```
+If you already have a script, paste the scene and say what needs to stay. You can skip the pitch entirely.
 
-The [skill](.agents/skills/hollywood-director-writer-agent/SKILL.md) includes story and visual references, output templates and optional Python tools. Your assistant supplies the model. Script development requires no Python. Rendering and editing tools are separate.
+Your AI assistant supplies the model. The [director role](.agents/agents/zek-short-film-director.md) and [skill](.agents/skills/hollywood-director-writer-agent/SKILL.md) help with writing and shot planning. Rendering, animation and editing require separate tools.
 
 ## Optional local checks
 
-Run from the repository root with Python 3.11+ and its standard library.
+For reference searches and data checks, run these commands from the repository root with Python 3.11+ and its standard library.
 
 ```sh
 python -X utf8 .agents/skills/hollywood-director-writer-agent/scripts/aesthetic_db.py retrieve --brief "memory emotional-distance" --limit 2
 python -X utf8 .agents/skills/hollywood-director-writer-agent/scripts/validate_knowledge_base.py
 ```
 
-Keep unreleased scripts, personal references and client materials out of public issues. Please share only anonymized examples.
+Please share only anonymized examples in [Issues](https://github.com/ZEKKK666/zek-short-film-director/issues). Keep unreleased scripts and client materials private.
 
 © 2026 ZEK. All rights reserved. This public repository has no open-source license. Contact [ZEK](https://github.com/ZEKKK666) for licensing. Referenced works belong to their respective rights holders.

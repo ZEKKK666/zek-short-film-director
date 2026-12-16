@@ -2,69 +2,54 @@
 
 # ZEK 短片导演
 
-**把一句「她舍不得搬走」，写成演员知道怎么演、摄影知道怎么拍的一场戏。**
+拍短片的时候，你可能已经知道要拍什么了，唯独没想好第一镜。也可能片子都快剪完了，还有两秒钟怎么看都别扭。
 
-[English](README.en.md) · [看完整分镜](examples/one-more-mark.md) · [下载项目 ZIP](https://github.com/ZEKKK666/zek-short-film-director/archive/refs/heads/main.zip) · [反馈](https://github.com/ZEKKK666/zek-short-film-director/issues)
+这种时候就把手里的东西给它看，直接说你卡在哪儿。它能陪你想开头、写分镜，也能只改那两秒。
 
-## 给它一句话
+[下载 ZIP](https://github.com/ZEKKK666/zek-short-film-director/archive/refs/heads/main.zip) · [绿联 NAS 示例对话](examples/orange-jacket.md) · [English](README.en.md)
 
-> 一个人退租，要把墙刷白。60 秒，一位演员，不哭，不用对白和闪回。怎么拍出她舍不得走？
+## 怎么用
 
-**《再量一次》**
+把 ZIP 解压，用 Codex 打开能看到 `AGENTS.md` 的那层文件夹。用其他能读本地文件的 AI 助手也行，记得保留隐藏的 `.agents` 目录。
 
-滚筒在一截铅笔线前停住。门边的墙上，从她三岁起，每年都有一条。
+接下来就可以聊了。拿我做的绿联 DXP4800 GT 短片《Orange Jacket》举个例子。下面这三轮对话，你可以照着试。
 
-她找了条和墙一样高的纸，把线一条条抄下来。抄到十七岁，她脱了鞋。
+**刚开始，连故事都没想好。**
 
-背贴墙，书搁在头顶。她忍不住回头看，书歪了。
+> 先读 AGENTS.md。我想给绿联 DXP4800 GT 做一条 36 秒的横版产品片，重点是相册里怎么找照片。想把机身的三维动画和软件界面串起来。先给我两个开头，每个用两三句话讲清楚就行。
 
-这次她没回头。摸着书底，给自己添了一笔。
+**挑个你喜欢的开头，让它往下写。**
 
-滚筒终于越过那截铅笔线。
+> 就用那个“记得橙色外套，想不起文件名”的开头。帮我把 36 秒拆成分镜。每一镜多长、画面里发生什么、声音从哪儿进，都写上。
 
-[读两个结尾、七个镜头和现场收声设计 →](examples/one-more-mark.md)
+**等你有了粗剪，可以截两张图给它。**
 
-## 第一次用
+> 这两张图是前后两个镜头。现在从搜索框里的星星一下跳到照片，有点断。能不能让它看起来像一个连续镜头？只改第 17 到 22 秒，音乐和前后镜头都别动。
 
-1. [下载 ZIP](https://github.com/ZEKKK666/zek-short-film-director/archive/refs/heads/main.zip) 并完整解压。保留隐藏的 `.agents` 目录。
-2. 用 Codex 或能读取本地文件的 AI 助手打开含有 `AGENTS.md` 的文件夹。
-3. 发出下面这段话。把场地、演员和时长换成你手里有的条件。
+[看看这三轮能拿到什么，附分镜节选和局部改稿 →](examples/orange-jacket.md)
 
-```text
-先读 AGENTS.md，按短片导演的方式工作。
-我有一间空房、一名演员和一桶白漆。她今天退租，舍不得走。
-60 秒，无对白，不能拍回忆。给我两个结尾，选一个写成分镜。
-每镜写清时间、动作、声音，以及观众在这一刻才明白的事。
-```
+手里已经有脚本，就从第二步开始。只想改一句台词，贴上那句和前后文就好。
 
-接着试一句「只剩半小时拍摄，压成四镜，保留书歪了的瞬间」。看看它怎么取舍。
+这个仓库提供导演和编剧用的指令、参考资料和检索工具。写脚本用你自己的 AI 助手就行，不用装 Python。示例里的三维、合成和剪辑需要另外的制作工具。
 
-项目提供导演指令、创作参考和本地检索工具。写剧本只需你自己的 AI 助手，无需安装 Python。模型和费用由所用平台决定。这里交付文本和拍摄方案，视频生成与剪辑需要另接工具。
+## 想翻翻里面的资料？
 
-## 手里已经有一稿？
+[导演角色](.agents/agents/zek-short-film-director.md) · [创作技能](.agents/skills/hollywood-director-writer-agent/SKILL.md) · [67 个影片案例](.agents/skills/hollywood-director-writer-agent/references/canon-60-mechanism-atlas.md) · [17 份创作者方法分析](.agents/skills/hollywood-director-writer-agent/references/creator-method-atlas.md) · [19 条摄影美学决策](.agents/skills/hollywood-director-writer-agent/data/cinematic-aesthetics/decision-atoms.json)
 
-| 你的问题 | 可以直接这样问 |
-| --- | --- |
-| 人物一直在解释 | 删掉他说自己后悔的那句话。用他第二次拿起钥匙时的动作补回意思。 |
-| 反转靠字幕 | 哪一条信息给早了？只换两个镜头的顺序，先别改台词。 |
-| 现场拍不出来 | 两个演员只能分开拍。把争吵改成一场不需要同框的戏，标出声音先进入的地方。 |
-| 镜头很美，情绪没到 | 只许换一次机位。在哪个动作后靠近人物最有效？给一个反例。 |
+<details>
+<summary>可选 · 在本地检索摄影参考、校验资料</summary>
 
-## 打开导演工具箱
-
-从 [角色](.agents/agents/zek-short-film-director.md) 进入 [创作技能](.agents/skills/hollywood-director-writer-agent/SKILL.md)。工具箱含 34 份参考文档，收录 [67 个影片案例](.agents/skills/hollywood-director-writer-agent/references/canon-60-mechanism-atlas.md)、[17 份创作者方法分析](.agents/skills/hollywood-director-writer-agent/references/creator-method-atlas.md) 和 [19 条摄影美学决策](.agents/skills/hollywood-director-writer-agent/data/cinematic-aesthetics/decision-atoms.json)。案例含剧透。
-
-想查「回忆一定要加滤镜吗」？在仓库根目录用 Python 3.11+ 运行以下可选命令。查询和校验仅使用标准库。
+在项目根目录运行下面两条命令，需要 Python 3.11 或更新版本。第一条查和记忆、转场有关的摄影案例，第二条检查资料是否齐全。
 
 ```sh
 python -X utf8 .agents/skills/hollywood-director-writer-agent/scripts/aesthetic_db.py retrieve --brief "记忆 转场" --limit 2
 python -X utf8 .agents/skills/hollywood-director-writer-agent/scripts/validate_knowledge_base.py
 ```
 
-第一条会查到《降临》的摄影分析。可以据此做一次试拍，保持光线和调色不变，只改摄影机跟人物的距离。第二条检查资料结构和引用，无法评判一场戏好不好看。
+</details>
 
 ## 反馈与授权
 
-欢迎在 [Issues](https://github.com/ZEKKK666/zek-short-film-director/issues) 分享脱敏后的创作难题、预期和实际效果。请勿提交未公开剧本、客户素材或账号信息。
+哪一步没得到你想要的结果？可以在 [Issues](https://github.com/ZEKKK666/zek-short-film-director/issues) 留个例子。换掉人名和项目细节就好，未公开的剧本和客户素材请留在本地。
 
-© 2026 ZEK。项目目前公开展示，保留所有权利，暂未授予开源许可。需要项目授权，请通过 [GitHub](https://github.com/ZEKKK666) 联系作者。引用作品及相关权利归各自权利人所有。
+© 2026 ZEK。保留所有权利，暂未授予开源许可。如需授权，请联系[作者](https://github.com/ZEKKK666)。引用作品的权利归各自权利人所有。
